@@ -1,5 +1,3 @@
-# Cahier de labo : 2026-09-11 Kevin
-
 Suite à la rédaction de notre cahier des charges à la première séance, cette séance a été dédiée à la planification du projet. Cette séance n'a représenté qu'environ 1h de travail en groupe, la partie cours de la séance ayant été plus longue que prévu.
 
 J'ai proposé à l'équipe le choix de Jira pour réaliser la planification des tâches dans le temps et leur attribution sous forme de tickets qui peuvent ensuite être convertis en diagramme de Gantt pour une représentation plus visuelle. Nous avons commencé rapidement à définir les grands blocs du projet.
